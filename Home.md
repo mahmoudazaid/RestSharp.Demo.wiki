@@ -1,1 +1,1 @@
-In this Wiki we will try to understand the API to help us in testing purposes
+In this Wiki we will try to understand the API to help us in testing purposes. and you can check the code for API automation testing
