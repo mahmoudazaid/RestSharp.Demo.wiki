@@ -1,6 +1,6 @@
 In this Wiki we will try to understand the API to help us in testing purposes. and you can check the code for API automation testing
 
-Table of Content
+# Table of Content
 ## API
 * [Introduction](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/Introduction)
 * [HTTP Methods](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/HTTP-Methods)
