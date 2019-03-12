@@ -16,8 +16,8 @@
 * [RestSharp](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/RestSharp)
 * [SpecFlow](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/SpecFlow)
 
-## [Automation Framework](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/API-Automation-Framework)
-* [Getting Started]
+## Automation Framework
+* [Getting Started](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/Geting-Started)
 
 
 ## Referances
