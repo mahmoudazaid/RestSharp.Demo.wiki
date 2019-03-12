@@ -20,3 +20,4 @@ Now Let's start to build our framework we will try to design the architecture pe
     <add key="RestAPI" value="http://dummy.restapiexample.com/api/v1/" />    
 </appSettings>
 ```
+7. Make sure to add `System.configuration` referance by Right-Click > Add Referance > Search for the referance
