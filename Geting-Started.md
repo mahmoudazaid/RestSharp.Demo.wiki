@@ -6,6 +6,7 @@ Now Let's start to build our framework we will try to design the architecture pe
 3. Choose Test > Unit Test Project (.NET Framework)
 ![](https://github.com/mahmoudazaid/RestSharp.Demo/blob/master/images/CreateProjectpng.png)
 4. Right-Click on the project > Manage NuGet Packages...
+![](https://github.com/mahmoudazaid/RestSharp.Demo/blob/master/images/ManageNuGet.png)
 5. Search for the following packages and install them
 * NUnit
 * SpecFlow
@@ -14,6 +15,7 @@ Now Let's start to build our framework we will try to design the architecture pe
 5. Right-Click on the project > Add > New Folder
 * Features
 * StepDefentions
+![](https://github.com/mahmoudazaid/RestSharp.Demo/blob/master/images/NewFolders.png)
 6. In the `App.config` file add the below code to configure the Client URL
 ```
 <appSettings>
