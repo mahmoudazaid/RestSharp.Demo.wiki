@@ -4,6 +4,6 @@
 * URI: Uniform Resource Identifier (URI) to identify the resource on the server.
 * Version: HTTP version. For example, HTTP v1.1.
 ### 2. Header
-* Metadata of the HTTP Request message 
+* Metadata of the HTTP Request message may be zero headres or more than one
 ### 3 . Body 
 * Message content or Resource representation.
