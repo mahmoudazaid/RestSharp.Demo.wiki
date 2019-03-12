@@ -17,6 +17,7 @@ Now Let's start to build our framework we will try to design the architecture pe
 * StepDefentions
 
 ![](https://github.com/mahmoudazaid/RestSharp.Demo/blob/master/images/NewFolders.png)
+
 6. In the `App.config` file add the below code to configure the Client URL
 ```
 <appSettings>
