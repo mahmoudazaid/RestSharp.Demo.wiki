@@ -37,5 +37,14 @@ The below is some of HTTP status code:
 ### 401 Unauthorized
 * The requested page needs a username and a password.
 
+### 403 FORBIDDEN
+* User is not having access to the method being used. For example, Delete access without admin rights.
+
 ### 404 Not Found
 * The server can not find the requested page.
+
+### 409 CONFLICT
+* Conflict situation while executing the method. For example, adding duplicate entry.
+
+### 500 INTERNAL SERVER ERROR
+* The server has thrown some exception while executing the method.
