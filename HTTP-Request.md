@@ -1,4 +1,4 @@
-# The HTTP Request contains the following format:
+# The client send HTTP Request contains the following format:
 ### 1. Request Line
 *  Verb: HTTP methods such as GET, POST, DELETE, PUT, etc.
 * URI: Uniform Resource Identifier (URI) to identify the resource on the server.
