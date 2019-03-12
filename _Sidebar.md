@@ -1,2 +1,12 @@
 ## API
+* [Introduction](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/Introduction)
 * [HTTP Methods](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/HTTP-Methods)
+* [HTTP Request](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/HTTP-Request)
+* [HTTP Response](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/HTTP-Response)
+* [HTTP Status Code](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/HTTP-Status-Code)
+* [Methods Examples](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/Methods-Examples)
+* [Idempotence](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/Idempotence)
+
+## API Testing
+* [Introduction](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/Testing-API)
+* [API Testing VS. Unit Testing](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/API-Testing-vs.-Unit-Testing)
