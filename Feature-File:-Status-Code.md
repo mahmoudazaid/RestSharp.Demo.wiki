@@ -1,4 +1,4 @@
-Let's create feature file and generate our first test case that test the response status code 
+Let's create a feature file and generate our first test case that tests the response status code, the main idea to test the API is defining the endpoint, then create the request, execute the request and finally check the response from the API
 
 ### 1. Right-Click on Features folder > Add > New Item > SpecFlow Feature File
 
@@ -9,15 +9,15 @@ Let's create feature file and generate our first test case that test the respons
 ### 3. Write the below Gherkin syntax in the feature file
 ```
 Feature: GetSingleEmployeeApi
-	This page will contains information about, how to access particular employee data using rest api /employee.
+	This page will contain information about, how to access particular employee data using rest API/employee.
 
 Scenario: Check Get Single employee status
-Given Create Request "employee/{id}" with method "GET"
+Given Create Request "employee/{id}" with "GET" method
 When Create URL segment for "id" with parameter "7337"
 And Execute API
 Then returned status code will be "200"
 ```
-### 4. Right-Click inside feature file > Generate Step Defentions > Copy Methods to Clipboard
+### 4. Right-Click inside feature file > Generate Step Definitions > Copy Methods to Clipboard
 ![](https://github.com/mahmoudazaid/RestSharp.Demo/blob/master/images/GenerateStepDefention.png)
 ![](https://github.com/mahmoudazaid/RestSharp.Demo/blob/master/images/CopyMethods.png)
 
