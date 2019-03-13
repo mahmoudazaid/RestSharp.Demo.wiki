@@ -1,4 +1,4 @@
-In this Wiki we will try to understand the API to help us in testing purposes. and you can check the code for API automation testing
+In this Wiki, we will try to understand the API to help us in testing purposes. and you can check the code for API automation testing
 
 # Table of Content
 ## API
@@ -21,7 +21,7 @@ In this Wiki we will try to understand the API to help us in testing purposes. a
 
 ## Automation Framework
 * [Getting Started](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/Geting-Started)
-* [First Feature File](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/First-Feature-File)
+* [Feature File: Status Code](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/First-Feature-File)
 
 
 ## Referances
