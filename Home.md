@@ -23,6 +23,7 @@ In this Wiki, we will try to understand the API to help us in testing purposes. 
 * [Getting Started](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/Geting-Started)
 * [Feature File: Status Code](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/First-Feature-File)
 * [SharedSteps Defention Class](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/SharedSteps-Defention-Class)
+* [Deserialization](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/Deserialization)
 
 
 ## Referances
