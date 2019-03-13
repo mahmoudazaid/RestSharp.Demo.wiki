@@ -1,4 +1,4 @@
-Now Let's start to build our framework we will try to design the architecture peace by peace and install needed packages 
+Now Let's start to build our framework, we will try to design the architecture peace by peace and install needed packages 
 
 ### 1. Open Visual Studio
 ### 2. Open-File > New > Project
