@@ -21,4 +21,4 @@ Then returned status code will be "200"
 ![](https://github.com/mahmoudazaid/RestSharp.Demo/blob/master/images/GenerateStepDefention.png)
 ![](https://github.com/mahmoudazaid/RestSharp.Demo/blob/master/images/CopyMethods.png)
 
-### 5. StepDefentions Folder > Open StepDefnetion File > in the class Past the copied methods
+### 5. StepDefentions Folder > Open StepDefnetion File > in the class Paste the copied methods
