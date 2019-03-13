@@ -12,3 +12,6 @@ RestSharp includes deserializers to process XML and JSON. Upon receiving a respo
 * *+json - JsonDeserializer (content types using a Structured Suffix Syntax specifying JSON)
 * *+xml - XmlDeserializer (content types using a Structured Suffix Syntax specifying XML)
 * @*@ - XmlDeserializer (all other content types not specified)
+
+### Why it is needed?
+* Deserialize it into an object type that makes sense for the consumer, accesses the response content and check if the returned response is correct
