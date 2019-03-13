@@ -8,7 +8,7 @@ public static IRestResponse apiResult;
 ```
 ### 2. Implement create request step
 ```
-[Given(@"Create Request ""(.*)"" with method ""(.*)""")]
+[Given(@"Create Request ""(.*)"" with ""(.*)"" method")]
 public void GivenCreateRequestWithMethod(string _request, Method _method)
 {
 request = new RestRequest(_request, _method);
