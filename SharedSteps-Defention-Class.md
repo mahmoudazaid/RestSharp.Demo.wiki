@@ -1,4 +1,4 @@
-In the previous lesson we are created our first feature file and generate the step definitions methods now we will implement those methods you will find the final implemented class [here](https://github.com/mahmoudazaid/RestSharp.Demo/blob/master/RestSharp.Demo/Features/StepDefinition/SharedSteps.cs)
+In the previous lesson we are created our first feature file and generate the step definitions methods now we will implement those methods you will find the final implemented class [here](https://github.com/mahmoudazaid/RestSharp.Demo/blob/master/RestSharp.Demo/StepDefinition/SharedSteps.cs)
 
 ### 1. Define the public variables as below
 ```
