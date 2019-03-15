@@ -23,7 +23,7 @@ Then The employee should have the following values
 | profile_image	  |		 |
 ```
 
-those steps have been created in the first feature file 
+those steps have been created and step definition implemented in the first feature file lesson 
 ```
 Given Create Request "employee/{id}" with "GET" method
 When Create URL segment for "id" with parameter "8126"
