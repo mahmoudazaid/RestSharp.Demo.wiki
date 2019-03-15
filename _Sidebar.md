@@ -22,6 +22,7 @@
 * [SharedSteps Defention Class](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/SharedSteps-Defention-Class)
 * [Deserialization](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/Deserialization)
 * [Feature File: Response Content](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/Feature-File:-Response-Content)
+* [StepDefention: Response Content](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/StepDefention:-Response-Content)
 
 ## Referances
 * [Referances](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/Referances)
