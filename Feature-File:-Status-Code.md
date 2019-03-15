@@ -1,6 +1,6 @@
 Let's create a feature file and generate our first test case that tests the response status code, the main idea to test the API is defining the endpoint, then create the request, execute the request and finally check the response from the API
 
-you can find the final feature file [here](https://github.com/mahmoudazaid/RestSharp.Demo/blob/master/RestSharp.Demo/Features/GetSignalEmployee.feature)
+you can find the final feature file [here](https://github.com/mahmoudazaid/RestSharp.Demo/blob/master/RestSharp.Demo/Features/SingleEmployeeStatusCode.feature)
 
 ### 1. Right-Click on Features folder > Add > New Item > SpecFlow Feature File
 
