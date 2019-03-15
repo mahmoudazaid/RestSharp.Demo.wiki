@@ -4,6 +4,7 @@ Now in this lesson, we will implement the step definition to deserialize the res
 
 ### 2. Under the model folder > create `Employee` property class
 ![](https://github.com/mahmoudazaid/RestSharp.Demo/blob/master/images/EmployeeClass.png)
+
  you can find this class [here](https://github.com/mahmoudazaid/RestSharp.Demo/blob/master/RestSharp.Demo/Model/Employee.cs)
 
 The API result showing as below:
