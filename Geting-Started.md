@@ -25,6 +25,7 @@ This code for global configuration of the endpoint
     <add key="RestAPI" value="http://dummy.restapiexample.com/api/v1/" />    
 </appSettings>
 ```
-### 7. Make sure to add `System.configuration` referance by `Right-Click > Add Referance > Search for the referance`
+### 7. Make sure to add `System.configuration` referance
 We need this refrence to provides access to configuration files for client applications.
+Right-Click > Add Referance > Search for the referance
 ```public static RestClient api = new RestClient(ConfigurationManager.AppSettings["RestAPI"]);```
