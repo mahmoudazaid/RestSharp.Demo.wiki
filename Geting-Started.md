@@ -25,7 +25,8 @@ This code for global configuration of the endpoint
     <add key="RestAPI" value="http://dummy.restapiexample.com/api/v1/" />    
 </appSettings>
 ```
-### 7. Make sure to add `System.configuration` referance
-We need this refrence to provides access to configuration files for client applications.
+Check The final `app.config` file [here](https://github.com/mahmoudazaid/RestSharp.Demo/blob/master/RestSharp.Demo/App.config)
+### 7. Make sure to add `System.configuration` reference
+We need this reference to provides access to configuration files for client applications.
 Right-Click > Add Referance > Search for the referance
 ![](https://github.com/mahmoudazaid/RestSharp.Demo/blob/master/images/SystemConfiguration.png)
