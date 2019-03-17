@@ -27,7 +27,7 @@ In this Wiki, we will try to understand the API to help us in testing purposes. 
 * [Feature File: Response Content](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/Feature-File:-Response-Content)
 * [StepDefention: Response Content](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/StepDefention:-Response-Content)
 * [Feature File: Create New Employee](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/Feature-File:-Create-New-Employee)
-* [StepDefntion: Create New Employee](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/StepDefnition:-Create-New-Employee)
+* [StepDefention: Create New Employee](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/StepDefnition:-Create-New-Employee)
 
 
 
