@@ -28,5 +28,4 @@ This code for global configuration of the endpoint
 ### 7. Make sure to add `System.configuration` referance
 We need this refrence to provides access to configuration files for client applications.
 Right-Click > Add Referance > Search for the referance
-
-```public static RestClient api = new RestClient(ConfigurationManager.AppSettings["RestAPI"]);```
+![](https://github.com/mahmoudazaid/RestSharp.Demo/blob/master/images/SystemConfiguration.png)
