@@ -28,3 +28,16 @@ JsonSerializer serializer = new JsonSerializer();
 jsonBody = serializer.Serialize(obj);
 }
 ```
+### 3. Add the created JSON to the API request
+```
+[When(@"Add the serialized body to the API request")]
+public void WhenAddTheCreatedBodyToTheAPIRequest()
+{
+SharedSteps.request.AddJsonBody(jsonBody);
+}   
+```
+### 4. The remaining steps were implemeted in the first lesson of creating StepDefintions
+```
+And Execute API
+Then returned status code will be "200"
+```
