@@ -1,6 +1,11 @@
 In this lesson, we will Understand the concept of Deserialization with RestSharp in C# 
-### What is Deserialization?
-* Deserialization Converting any encoding format ### to Objects
+
+Serialization is a process of converting an object into a sequence of bytes which can be persisted to a disk or database or can be sent through streams. The reverse process of creating an object from a sequence of bytes is called deserialization.
+
+
+### What is Serialization?
+* Serialization is a process of converting an object into a sequence of bytes such as Json which can be persisted to a disk or database or can be sent through streams. The reverse process of creating object from sequence of bytes is called deserialization.
+* Deserialization Converting any encoding format to Objects
 
 RestSharp includes deserializers to process XML and JSON. Upon receiving a response, RestClient chooses the correct deserializer to use based on the Content-Type returned by the server.
 
