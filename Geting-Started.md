@@ -10,6 +10,7 @@ Now Let's start to build our framework, we will try to design the architecture p
 ### 5. Search for the following packages and install them
 * NUnit
 * SpecFlow
+* SpecFlow.Assist.Dynamic
 * RestSharp
 * FluentAssertions
 ### 5. Right-Click on the project > Add > New Folder
