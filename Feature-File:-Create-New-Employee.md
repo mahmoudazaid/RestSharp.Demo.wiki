@@ -1,6 +1,6 @@
 The objective in this lesson and the next one is to learn how to Serialize the object to send it as A JSON body in API request with method POST
 
-### 1. Create a new feature file 
+### Create a new feature file 
 ```
 Feature: CreateNewEmployee
 This page will contains information about, how to create employee data using rest /employee.
