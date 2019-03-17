@@ -8,7 +8,7 @@ This page will contains information about, how to create employee data using res
 Scenario: Create a new employee
 Given Create Request "create" with "POST" method
 When I create a request body with the following values
-| name		 |salary| age |  
+| name	     |salary| age |  
 |TestEmployee| 5000 |25   |
 And Add the serialized body to the API request
 And Execute API
