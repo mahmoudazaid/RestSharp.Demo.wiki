@@ -19,4 +19,5 @@ RestSharp includes deserializers to process XML and JSON. Upon receiving a respo
 * @*@ - XmlDeserializer (all other content types not specified)
 
 ### Why it is needed?
+* Serialize it to create the request body and send it as a JSON file
 * Deserialize it into an object type that makes sense for the consumer, accesses the response content and check if the returned response is correct
