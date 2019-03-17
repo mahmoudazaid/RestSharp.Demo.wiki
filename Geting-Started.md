@@ -19,7 +19,7 @@ Now Let's start to build our framework, we will try to design the architecture p
 ![](https://github.com/mahmoudazaid/RestSharp.Demo/blob/master/images/NewFolders.png)
 
 ### 6. In the `App.config` file add the below code to configure the Client URL
-This code for global configuration of the end point
+This code for global configuration of the endpoint
 ```
 <appSettings>
     <add key="RestAPI" value="http://dummy.restapiexample.com/api/v1/" />    
@@ -27,4 +27,4 @@ This code for global configuration of the end point
 ```
 ### 7. Make sure to add `System.configuration` referance by `Right-Click > Add Referance > Search for the referance`
 We need this refrence to provides access to configuration files for client applications.
-`public static RestClient api = new RestClient(ConfigurationManager.AppSettings["RestAPI"]);`
+```public static RestClient api = new RestClient(ConfigurationManager.AppSettings["RestAPI"]);```
