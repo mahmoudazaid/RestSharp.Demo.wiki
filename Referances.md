@@ -1,5 +1,1 @@
-* [Guru99](https://www.guru99.com/api-testing.html)
-* [RestAPITutorial](https://www.restapitutorial.com/lessons/idempotency.html)
-* [joecolantonio](https://www.joecolantonio.com/12-open-source-api-testing-tools-rest-soap-services/)
-* [RestSharp Wiki](https://github.com/restsharp/RestSharp/wiki)
-* [ExecuteAutomation](http://www.executeautomation.com)
+* [TutorialsPoint](https://www.tutorialspoint.com/software_testing_dictionary/test_automation.htm)
