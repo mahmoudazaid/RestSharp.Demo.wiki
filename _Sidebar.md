@@ -2,6 +2,7 @@
 * [Introduction](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/Introduction)
 * [HTTP Methods](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/HTTP-Methods)
 * [HTTP Request](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/HTTP-Request)
+* [API Parameters](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/API-Parameters)
 * [HTTP Response](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/HTTP-Response)
 * [HTTP Status Code](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/HTTP-Status-Code)
 * [Methods Examples](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/Methods-Examples)
