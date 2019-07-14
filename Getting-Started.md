@@ -13,7 +13,7 @@ Now Let's start to build our framework, we will try to design the architecture p
 * SpecFlow.Assist.Dynamic
 * RestSharp
 * FluentAssertions
-### 5. Right-Click on the project > Add > New Folder
+### 6. Right-Click on the project > Add > New Folder
 * Features
 * StepDefentions
 
