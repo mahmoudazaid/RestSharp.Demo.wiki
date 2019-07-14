@@ -21,7 +21,7 @@ In this Wiki, we will try to understand the API to help us in testing purposes. 
 * [SpecFlow](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/SpecFlow)
 
 ## Automation Framework
-* [Getting Started](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/Geting-Started)
+* [Getting Started](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/Getting-Started)
 * [Feature File: Status Code](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/First-Feature-File)
 * [SharedSteps Defention Class](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/SharedSteps-Defention-Class)
 * [Serialization And Deserialization](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/Deserialization)
