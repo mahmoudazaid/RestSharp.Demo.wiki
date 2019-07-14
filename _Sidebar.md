@@ -18,7 +18,7 @@
 * [SpecFlow](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/SpecFlow)
 
 ## Automation Framework
-* [Getting Started](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/Geting-Started)
+* [Getting Started](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/Getting-Started)
 * [Feature File: Status Code](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/Feature-File:-Status-Code)
 * [SharedSteps Defention Class](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/SharedSteps-Defention-Class)
 * [Serialization And Deserialization](https://github.com/mahmoudazaid/RestSharp.Demo/wiki/Deserialization)
